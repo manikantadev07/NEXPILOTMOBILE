@@ -3,6 +3,7 @@ name: Build NexPilot Mobile Debug APK
 on:
   push:
     branches:
+      - manikanta.dev07
       - main
   workflow_dispatch:
 
@@ -19,9 +20,6 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
 
       - name: Grant execute permission to Gradle wrapper
         run: chmod +x gradlew
