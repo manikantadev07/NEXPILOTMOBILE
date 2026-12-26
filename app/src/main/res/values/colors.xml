@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="oled_black">#06070B</color>
+    <color name="dark_glass">#10141E</color>
+    <color name="dark_glass_elevated">#12161F</color>
+    <color name="subtle_border">#232A3B</color>
+    <color name="accent_violet">#A78BFA</color>
+    <color name="accent_cyan">#38BDF8</color>
+    <color name="cool_silver">#94A3B8</color>
+    <color name="pure_white">#FFFFFF</color>
+    <color name="emerald_granted">#22C55E</color>
+</resources>

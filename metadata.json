@@ -1,0 +1,6 @@
+{
+  "name": "NexPilot Mobile",
+  "description": "Hands-free multilingual Android AI phone-control agent powered by Accessibility gestures, floating Cursor #12, Firebase Auth, and Supabase Edge Functions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

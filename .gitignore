@@ -1,0 +1,38 @@
+# Gradle / IDE / Local
+*.iml
+.gradle/
+.kotlin/
+.idea/
+/build
+build/
+app/build/
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+.android-preview/
+*-debug.log
+.DS_Store
+
+# Secrets & Keystores (NEVER commit to GitHub!)
+.env
+.env.*
+!.env.example
+secrets.properties
+keystore.properties
+keystore/
+*.jks
+*.keystore
+debug.keystore
+google-services.json
+app/google-services.json
+public/assets/aistudio/google-services*
+service-account*.json
+
+# Build outputs (upload APK to GitHub Releases, NOT source repo!)
+*.apk
+*.aab
+*.ap_
+
+# Internal AI Studio scratch files
+.aistudio/

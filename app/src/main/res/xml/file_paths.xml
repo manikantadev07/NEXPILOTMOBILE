@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <external-files-path
+        name="nexpilot_exports"
+        path="NexPilot/" />
+    <files-path
+        name="nexpilot_internal"
+        path="nexpilot/" />
+</paths>

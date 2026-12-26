@@ -1,0 +1,2 @@
+[functions.nexpilot-mobile-agent]
+verify_jwt = false
